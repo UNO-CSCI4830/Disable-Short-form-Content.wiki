@@ -16,7 +16,7 @@ FR4-2 Usage Visualizations: https://github.com/UNO-CSCI4830/Disable-Short-form-C
 
 FR5-2 Pet Feature: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/petLogic.py#L59-L140
 
-FR6-2 Information Storage: 
+FR6-2 Information Storage: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/signals.py#L9-L18
 
 FR7-2 User Share Code and Tracking: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/models.py#L9-L26  
   
@@ -33,7 +33,7 @@ FR13-2 Recommended Tab:
 https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/templates/tracker/resources.html#L6-L12  
 https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/templates/tracker/resources.html#L311-L345 
 
-FR14-2  Account Accessibility: 
+FR14-2  Account Accessibility: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/models.py#L7-L36
 
 FR15-2  Remote Hosting: 
 
