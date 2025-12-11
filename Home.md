@@ -6,15 +6,15 @@ Outside Host Link: https://disable-short-form-content.onrender.com
 
 ## FR & NFR Code Links
 
-FR1-2 Tracking Addiction Use:   
+FR1-2 Tracking Addiction Use: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/views.py#L69-L157
 
 FR2-2 Accounts: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/models.py#L7-L43
 
-FR3-2 Focus Platforms: 
+FR3-2 Focus Platforms: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/views.py#L40-L65
 
-FR4-2 Usage Visualizations: 
+FR4-2 Usage Visualizations: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/views.py#L161-L219
 
-FR5-2 Pet Feature: 
+FR5-2 Pet Feature: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/petLogic.py#L59-L140
 
 FR6-2 Information Storage: 
 
@@ -22,7 +22,7 @@ FR7-2 User Share Code and Tracking: https://github.com/UNO-CSCI4830/Disable-Shor
   
 FR8-2 Friends:  https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/views.py#L289-L425 
 
-FR9-2 Secondary Tracking:
+FR9-2 Secondary Tracking: 
   
 FR10-2 Taskbar:  https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/templates/tracker/navbar.html#L1-L140
 
