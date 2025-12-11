@@ -25,9 +25,9 @@ Deadlines: Lecture Assignment 1 - Due 10/1/25
   
 Participants: Kyron, Kurtis, John, Nathan, Ayla, Brendan  
   
-Notes:  
+Notes: During this meeting we were keeping on top of making sure that everyone had an idea on what the project was going to look like. We had multiple things due, most notable being the Team Project Assignment 2, with which we discussed possible FRs and NFRs for the project.  
   
-Action Items:  
+Action Items: Assigning individual group members FR and NFR requirements to fill our SRS document with and GitHub issues section of our repository.
   
 Deadlines: Lecture Assignment 1 - Due 10/1/25, Team Project Assignment 2 - Due 10/7/25  
   
@@ -35,9 +35,9 @@ Deadlines: Lecture Assignment 1 - Due 10/1/25, Team Project Assignment 2 - Due 1
   
 Participants: Kyron, Kurtis, John, Nathan, Ayla, Brendan  
   
-Notes:  
+Notes: This meeting was a planning meeting as we were still unsure of React Native and how our full implementation would have to work. We were researching using documentation and YouTube to understand if we could reach out original idea without having to hard code a new kotlin link to the android accessibility settings.  
   
-Action Items:  
+Action Items: We had the Midterm coming up and so this was our last meeting before that. We discussed many things that would be included on the exam to help each other study.  
   
 Deadlines: Midterm Exam - Due 10/17/25
   
@@ -45,9 +45,11 @@ Deadlines: Midterm Exam - Due 10/17/25
   
 Participants: Kyron, Kurtis, John, Nathan, Ayla, Brendan  
   
-Notes:  tutorial node  
+Notes: During this meeting we were able to set up working within Expo, being able to run the tutorial "Hello World" program so that once you downloaded the app and scanned it, that you could see the changes of your program on your phone
+
+This was also the meeting we decided that since we had decided this as our project, we would have to be able to pack our expo application as an APK, and began researching how we could do this efficiently to develop our application.
   
-Action Items:  
+Action Items: set up hello world node, pushed it to the repository for everyone to look at and use. We made note of the Sprint one presentation that was upcoming and split up everyone's focus so that each person could develop a single part of the application. 
   
 Deadlines: Sprint 1 Presentation - Due 11/6/25  
   
@@ -55,9 +57,11 @@ Deadlines: Sprint 1 Presentation - Due 11/6/25
   
 Participants: Kyron, Kurtis, John, Nathan, Ayla, Brendan  
   
-Notes:  research kotlin link, had baseline js script for scrolling  
+Notes: This meeting had us each talking about our progressing parts of the application. Kurtis had been working on a baseline script for detecting the scrolling, John had a functioning UI, Kyron had continued to look over documentation and tried to grasp the kotlin link we would need to specially implement. 
+
+We found that each person was finding small successes but were struggling to use the Expo/React Native development stack. Many of the resources we found were not pertinent to the issues we were facing and could not find direct information with regard to the custom link to Android's accessibility settings
   
-Action Items:  
+Action Items: Continue contributions to GitHub and the application to prepare us for sprint 1. 
   
 Deadlines: Sprint 1 Presentation - Due 11/6/25 
   
