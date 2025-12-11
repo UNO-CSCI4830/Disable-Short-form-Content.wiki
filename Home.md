@@ -7,27 +7,43 @@ Outside Host Link: https://disable-short-form-content.onrender.com
 ## FR & NFR Code Links
 
 FR1-2 Tracking Addiction Use:   
+
 FR2-2 Accounts: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/models.py#L7-L43
+
 FR3-2 Focus Platforms: 
+
 FR4-2 Usage Visualizations: 
+
 FR5-2 Pet Feature: 
+
 FR6-2 Information Storage: 
+
 FR7-2 User Share Code and Tracking: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/models.py#L9-L26
 FR8-2 Friends:  
-FR9-2 Secondary Tracking:  
+
+FR9-2 Secondary Tracking:
+  
 FR10-2 Taskbar:  
+
 FR11-2 Widget Indicators:  
-FR12-2 Informational Help:   
-https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/templates/tracker/resources.html#L11-L189   
+
+FR12-2 Informational Help:  https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/templates/tracker/resources.html#L11-L189   
 FR13-2 Recommended Tab:  
 https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/templates/tracker/resources.html#L6-L12  
-https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/templates/tracker/resources.html#L311-L345  
+https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/templates/tracker/resources.html#L311-L345 
+
 FR14-2  Account Accessibility: 
+
 FR15-2  Remote Hosting: 
 
+
 NFR-1 Care with User Information: 
+
 NFR-2  Sensitivity to Subject: 
+
 NFR-3 Gamification:  
+
 NFR-4 Versatility: 
+
 NFR-5 Reliability: 
   
