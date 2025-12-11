@@ -23,7 +23,7 @@ FR8-2 Friends:  https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/
 
 FR9-2 Secondary Tracking:
   
-FR10-2 Taskbar:  
+FR10-2 Taskbar:  https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/templates/tracker/navbar.html#L1-L140
 
 FR11-2 Widget Indicators:  https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/templates/tracker/navbar.html#L117-L133
 
