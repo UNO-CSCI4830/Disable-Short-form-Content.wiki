@@ -81,9 +81,11 @@ Deadlines: Sprint 1 Presentation - Due 11/6/25
   
 Participants: Kyron, Kurtis, John, Nathan, Brendan  
   
-Notes:  resource page added, focus areas for sprint 2  
+Notes:  This meeting was the one after Sprint, one concluded, in which we determined what each person would work on for the next Sprint, and also compiled the work that was finished right after the Sprint. Nathan worked on a resources page, and had the layout finished at this meeting. Kyron would focus on the pet logic, Kurtis would continue to work on the accounts, including account sharing and friends. John was to work on additional links between back end and UI, and Brendan was to take on the graphs and visualization shown on the stats page.  
   
-Action Items:  
+after outlining each person's next step, we assessed the requirement for our next team assignment, being the unit test. We agreed to use PyTest, and each determined what we would be testing for our individual unit test.
+  
+Action Items: Further develop for sprint 2 
   
 Deadlines: Team Project Assignment 3 - Due 11/28/25  
   
@@ -91,9 +93,11 @@ Deadlines: Team Project Assignment 3 - Due 11/28/25
   
 Participants: Kyron, Kurtis, John, Nathan, Brendan  
   
-Notes:  pytest, additions to pet point logic and individual user codes, outlining end of project needs and requirements  
+Notes: This was the final meeting before we would record, and was where we outlined exactly what we wanted done before the Sprint 2 deadline. At this meeting we had developed additional pet logic, and the user friends based on individual codes was implemented. We created plans for each individual to assist in the final workings on the project, and moved to complete those. 
   
-Action Items:  
+We also discussed upcoming deadlines, including the group peer review, which was to each of our benefit to explicitly express what was worked on by each individual.
+  
+Action Items: Group Peer Review 
   
 Deadlines: Group Peer Review - Due 12/5/25  
   
@@ -101,8 +105,8 @@ Deadlines: Group Peer Review - Due 12/5/25
   
 Participants: Kyron, Kurtis, John, Nathan, Brendan  
   
-Notes:  finishing many parts of the project, remote hosting, documentation  
+Notes: This was our final meeting, we wrapped up any loose ends with regard to code, we had the improved pet logic finished, additional assets added, visualization of graphs completed, and remote hosting completed. All of these came together at the end so that we could record at this meeting for our final presentation. 
   
-Action Items:  
+Action Items:  Recorded final presentation, finish documentation
   
 Deadlines: Final Project Documentation & Final Project Presentation - Due 12/11/25, Final Exam - 12/16/25
