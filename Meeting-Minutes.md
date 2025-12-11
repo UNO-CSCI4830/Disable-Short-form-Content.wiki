@@ -3,7 +3,7 @@
   
 ## 9/17/25  
   
-###Participants:### Kyron, Kurtis, John, Nathan, Ayla, Brendan
+### Participants: ### Kyron, Kurtis, John, Nathan, Ayla, Brendan
 Notes: This was the first meeting that we really had together. We introduced ourselves to each other and talked about the work that we did for the first group project. 
 Action Items: We worked on finishing our Presentation for Group Assignment 1. recorded it for our asynchronous presentation, and found a time for our weekly meetings.
 Deadlines: Project Kickoff Presentation - due 9/18/25  
