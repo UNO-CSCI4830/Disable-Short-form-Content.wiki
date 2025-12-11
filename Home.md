@@ -1,6 +1,8 @@
 ## Welcome to the Disable-Short-form-Content wiki!
 
-We are HabitHatch! An Addiction Assistance Application
+We are HabitHatch! An Addiction Assistance Application  
+  
+Outside Host Link: https://disable-short-form-content.onrender.com  
 
 ## FR & NFR Code Links
 
