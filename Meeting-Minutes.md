@@ -69,9 +69,11 @@ Deadlines: Sprint 1 Presentation - Due 11/6/25
   
 Participants: Kyron, Kurtis, John, Nathan, Brendan  
   
-Notes:  first meeting since redesign  
+Notes: This meeting was a major turning part for our group. We had a complete redesign on what our app would functionally do, and so we had to essentially start from scratch. This being said, we were able to work hard and complete the baseline Django website, alongside meeting the goals for our website at the time. During this meeting, we finalized any merge conflicts regarding our individual parts of the website, and then proceeded to record for our Sprint 1 presentation. 
+
+Kurtis was focused on the account aspect, John was handling the UI, and Kyron was leading the team through this transition, while also focusing on the pet evolution aspect and the assets.  
   
-Action Items:  
+Action Items:  Recording Sprint one presentation.
   
 Deadlines: Sprint 1 Presentation - Due 11/6/25 
   
