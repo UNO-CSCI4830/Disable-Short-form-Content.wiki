@@ -1,4 +1,4 @@
-|**Sprint 1 Plan**|
+##Sprint 1 Plan
 ||
-|**Sprint 2 Plan**|
+##Sprint 2 Plan
 ||
