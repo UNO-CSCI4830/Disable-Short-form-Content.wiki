@@ -25,7 +25,7 @@ FR9-2 Secondary Tracking:
   
 FR10-2 Taskbar:  
 
-FR11-2 Widget Indicators:  
+FR11-2 Widget Indicators:  https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/templates/tracker/navbar.html#L117-L133
 
 FR12-2 Informational Help:  https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/templates/tracker/resources.html#L11-L189   
 FR13-2 Recommended Tab:  
