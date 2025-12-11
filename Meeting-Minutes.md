@@ -23,56 +23,80 @@ Deadlines: Lecture Assignment 1 - Due 10/1/25
   
 ## 10/1/25  
   
-Participants: Kyron, Kurtis, John, Nathan, Ayla, Brendan
+Participants: Kyron, Kurtis, John, Nathan, Ayla, Brendan  
+  
 Notes:  
-Action Items: 
-Deadlines: Lecture Assignment 1 - Due 10/1/25, Team Project Assignment 2 - Due 10/7/25
+  
+Action Items:  
+  
+Deadlines: Lecture Assignment 1 - Due 10/1/25, Team Project Assignment 2 - Due 10/7/25  
   
 ## 10/15/25  
   
-Participants: Kyron, Kurtis, John, Nathan, Ayla, Brendan
+Participants: Kyron, Kurtis, John, Nathan, Ayla, Brendan  
+  
 Notes:  
-Action Items: 
+  
+Action Items:  
+  
 Deadlines: Midterm Exam - Due 10/17/25
   
 ## 10/22/25  
   
-Participants: Kyron, Kurtis, John, Nathan, Ayla, Brendan
-Notes:  tutorial node
-Action Items: 
+Participants: Kyron, Kurtis, John, Nathan, Ayla, Brendan  
+  
+Notes:  tutorial node  
+  
+Action Items:  
+  
 Deadlines: Sprint 1 Presentation - Due 11/6/25  
   
 ## 10/29/25  
   
-Participants: Kyron, Kurtis, John, Nathan, Ayla, Brendan
-Notes:  research kotlin link, had baseline js script for scrolling
-Action Items: 
+Participants: Kyron, Kurtis, John, Nathan, Ayla, Brendan  
+  
+Notes:  research kotlin link, had baseline js script for scrolling  
+  
+Action Items:  
+  
 Deadlines: Sprint 1 Presentation - Due 11/6/25 
   
 ## 11/5/25  
   
-Participants: Kyron, Kurtis, John, Nathan, Brendan
-Notes:  first meeting since redesign 
-Action Items: 
+Participants: Kyron, Kurtis, John, Nathan, Brendan  
+  
+Notes:  first meeting since redesign  
+  
+Action Items:  
+  
 Deadlines: Sprint 1 Presentation - Due 11/6/25 
   
 ## 11/19/25  
   
-Participants: Kyron, Kurtis, John, Nathan, Brendan
-Notes:  resource page added, focus areas for sprint 2
-Action Items: 
-Deadlines: Team Project Assignment 3 - Due 11/28/25
+Participants: Kyron, Kurtis, John, Nathan, Brendan  
+  
+Notes:  resource page added, focus areas for sprint 2  
+  
+Action Items:  
+  
+Deadlines: Team Project Assignment 3 - Due 11/28/25  
   
 ## 12/1/25  
   
-Participants: Kyron, Kurtis, John, Nathan, Brendan
-Notes:  pytest, additions to pet point logic and individual user codes, outlining end of project needs and requirements
-Action Items: 
-Deadlines: Group Peer Review - Due 12/5/25
+Participants: Kyron, Kurtis, John, Nathan, Brendan  
+  
+Notes:  pytest, additions to pet point logic and individual user codes, outlining end of project needs and requirements  
+  
+Action Items:  
+  
+Deadlines: Group Peer Review - Due 12/5/25  
   
 ## 12/10/25  
   
-Participants: Kyron, Kurtis, John, Nathan, Brendan
-Notes:  finishing many parts of the project, remote hosting, documentation
-Action Items: 
+Participants: Kyron, Kurtis, John, Nathan, Brendan  
+  
+Notes:  finishing many parts of the project, remote hosting, documentation  
+  
+Action Items:  
+  
 Deadlines: Final Project Documentation & Final Project Presentation - Due 12/11/25, Final Exam - 12/16/25
