@@ -20,7 +20,7 @@ FR11-2 Widget Indicators:
 FR12-2 Informational Help:  
 FR13-2 Recommended Tab:  
 https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/templates/tracker/resources.html#L6-L12  
-https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/templates/tracker/resources.html#L311-L345
+https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/templates/tracker/resources.html#L311-L345  
 FR14-2  Account Accessibility: 
 FR15-2  Remote Hosting: 
 
