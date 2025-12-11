@@ -4,15 +4,21 @@
 ## 9/17/25  
   
 Participants: Kyron, Kurtis, John, Nathan, Ayla, Brendan  
+  
 Notes: This was the first meeting that we really had together. We introduced ourselves to each other and talked about the work that we did for the first group project.  
+  
 Action Items: We worked on finishing our Presentation for Group Assignment 1. recorded it for our asynchronous presentation, and found a time for our weekly meetings.  
+  
 Deadlines: Project Kickoff Presentation - due 9/18/25  
   
 ## 9/24/25  
   
-Participants: Kyron, Kurtis, John, Nathan, Ayla, Brendan
+Participants: Kyron, Kurtis, John, Nathan, Ayla, Brendan  
+  
 Notes: During this meeting we were discussing the baseline of the React Native stack, as none of our group members had worked on a mobile application let alone working on this stack. We looked into youtube videos regarding the stack and attempted to gain familiarity with what we would need to work on with regard to the plans decided on in group meeting 1 and how to implement those goals.   
-Action Items: Researching React Native Stack for development.
+  
+Action Items: Researching React Native Stack for development.  
+  
 Deadlines: Lecture Assignment 1 - Due 10/1/25
   
 ## 10/1/25  
