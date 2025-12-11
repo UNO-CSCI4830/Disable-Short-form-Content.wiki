@@ -6,44 +6,25 @@ Outside Host Link: https://disable-short-form-content.onrender.com
 
 ## FR & NFR Code Links
 
-FR1-2  
-  
-FR2-2  
-  
-FR3-2  
-  
-FR4-2  
-  
-FR5-2  
-  
-FR6-2  
-  
-FR7-2  
-  
-FR8-2  
-  
-FR9-2  
-  
-FR10-2  
-  
-FR11-2  
-  
-FR12-2  
-  
-FR13-2  
-  
-FR14-2  
-  
-FR15-2  
-  
+FR1-2 Tracking Addiction Use:   
+FR2-2 Accounts: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/models.py#L7-L43
+FR3-2 Focus Platforms: 
+FR4-2 Usage Visualizations: 
+FR5-2 Pet Feature: 
+FR6-2 Information Storage:  
+FR7-2 User Share Code and Tracking:  
+FR8-2 Friends:  
+FR9-2 Secondary Tracking:  
+FR10-2 Taskbar:  
+FR11-2 Widget Indicators:  
+FR12-2 Informational Help:  
+FR13-2 Recommended Tab:  
+FR14-2  Account Accessibility: 
+FR15-2  Remote Hosting: 
 
-NFR-1  
-  
-NFR-2  
-  
-NFR-3  
-  
-NFR-4  
-  
-NFR-5  
+NFR-1 Care with User Information: 
+NFR-2  Sensitivity to Subject: 
+NFR-3 Gamification:  
+NFR-4 Versatility: 
+NFR-5 Reliability: 
   
