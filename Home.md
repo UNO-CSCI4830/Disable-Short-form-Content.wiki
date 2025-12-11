@@ -18,7 +18,8 @@ FR5-2 Pet Feature:
 
 FR6-2 Information Storage: 
 
-FR7-2 User Share Code and Tracking: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/models.py#L9-L26
+FR7-2 User Share Code and Tracking: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/models.py#L9-L26  
+  
 FR8-2 Friends:  https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/views.py#L289-L425 
 
 FR9-2 Secondary Tracking:
