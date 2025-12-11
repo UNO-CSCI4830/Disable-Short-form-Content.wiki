@@ -2,6 +2,8 @@
   
 ## 9/24/25  
   
+This was the first real meeting that our group had together
+  
 ## 10/1/25  
   
 ## 10/15/25  
