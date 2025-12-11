@@ -40,9 +40,9 @@ FR15-2  Remote Hosting:
 
 NFR-1 Care with User Information: 
 
-NFR-2  Sensitivity to Subject: 
+NFR-2  Sensitivity to Subject: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/views.py#L261-L286
 
-NFR-3 Gamification:  
+NFR-3 Gamification: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/petLogic.py#L17-L57
 
 NFR-4 Versatility: 
 
