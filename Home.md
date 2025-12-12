@@ -14,7 +14,8 @@ FR3-2 Focus Platforms: https://github.com/UNO-CSCI4830/Disable-Short-form-Conten
 
 FR4-2 Usage Visualizations: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/views.py#L161-L219
 
-FR5-2 Pet Feature: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/petLogic.py#L59-L140
+FR5-2 Pet Feature: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/petLogic.py#L59-L140  
+https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/views.py#L119-147
 
 FR6-2 Information Storage: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/signals.py#L9-L18
 
