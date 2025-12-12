@@ -35,7 +35,8 @@ https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/tem
 
 FR14-2  Account Accessibility: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/models.py#L7-L36
 
-FR15-2  Remote Hosting: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/shortform_tracker/settings.py#L29
+FR15-2  Remote Hosting: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/shortform_tracker/settings.py#L29  
+https://render.com (hosting service used)
 
 
 NFR-1 Care with User Information:   
