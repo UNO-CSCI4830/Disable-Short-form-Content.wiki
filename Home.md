@@ -46,5 +46,5 @@ NFR-3 Gamification: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/b
 
 NFR-4 Versatility: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/templates/tracker/resources.html#L14-L189   
 
-NFR-5 Reliability: 
+NFR-5 Reliability: https://disable-short-form-content.onrender.com/   
   
