@@ -44,7 +44,7 @@ NFR-2  Sensitivity to Subject: https://github.com/UNO-CSCI4830/Disable-Short-for
 
 NFR-3 Gamification: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/petLogic.py#L17-L57
 
-NFR-4 Versatility: 
+NFR-4 Versatility: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/templates/tracker/resources.html#L14-L189   
 
 NFR-5 Reliability: 
   
