@@ -22,7 +22,7 @@ FR7-2 User Share Code and Tracking: https://github.com/UNO-CSCI4830/Disable-Shor
   
 FR8-2 Friends:  https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/views.py#L289-L425 
 
-FR9-2 Secondary Tracking: 
+FR9-2 Secondary Tracking: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/views.py#L74-L118   
   
 FR10-2 Taskbar:  https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/templates/tracker/navbar.html#L1-L140
 
