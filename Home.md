@@ -38,7 +38,9 @@ FR14-2  Account Accessibility: https://github.com/UNO-CSCI4830/Disable-Short-for
 FR15-2  Remote Hosting: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/shortform_tracker/settings.py#L29
 
 
-NFR-1 Care with User Information: 
+NFR-1 Care with User Information:   
+https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/templates/registration/signup.html#L1-L9   
+https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/usage_data.csv#L1-L28
 
 NFR-2  Sensitivity to Subject: https://github.com/UNO-CSCI4830/Disable-Short-form-Content/blob/main/tracker/views.py#L261-L286
 
